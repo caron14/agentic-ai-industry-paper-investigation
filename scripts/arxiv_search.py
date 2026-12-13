@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
-"""arXiv API を使って候補論文を収集するスクリプト。
+"""Collect candidate papers using the arXiv API.
 
-- 依存は標準ライブラリのみ（urllib / xml.etree）。arXiv API の Atom フィードを解析する。
-- レート制限に配慮し、リクエスト間隔を既定3秒あける（取得は直列、選別・執筆は並列）。
-- 出力は JSON。既存の papers/index.yaml にある arxiv_id には existing=true を付ける。
-- 検索対象はタイトル・要約・著者・カテゴリ。採用判定は結果を確認した上で行う。
+- Dependencies are standard library only (urllib / xml.etree). Parses the
+  arXiv API Atom feed.
+- To respect rate limits, waits a default of 3 seconds between requests
+  (fetching is serial; screening and writing are parallel).
+- Output is JSON. Papers whose arxiv_id is already in papers/index.yaml
+  are marked existing=true.
+- Search targets are title, abstract, authors, and categories. Decide
+  whether to adopt a paper only after checking the results.
 """
 from __future__ import annotations
 
@@ -25,8 +29,8 @@ API_URL = "https://export.arxiv.org/api/query"
 
 ATOM = {"atom": "http://www.w3.org/2005/Atom"}
 
-# 各領域（領域×検索角度）に対応する arXiv API クエリ
-# 本リポジトリは産業利用に絞るため、全クエリに産業文脈の制約を入れる。
+# arXiv API queries for each domain (domain x search angle)
+# This repository is focused on industrial use, so every query includes an industrial-context constraint.
 DOMAIN_QUERIES: dict[tuple[str, str], str] = {
     ("01-foundations", "A"): 'all:"agentic AI" AND (all:industry OR all:industrial OR all:enterprise)',
     ("01-foundations", "B"): '(all:"AI agent" OR all:"LLM agent") AND (all:"case study" OR all:"field study" OR all:deployment) AND (all:industry OR all:enterprise OR all:business)',
@@ -107,7 +111,7 @@ def fetch(query: str, max_results: int) -> list[dict]:
 
 
 def fetch_with_retries(query: str, max_results: int, delay: float, retries: int = 3) -> list[dict]:
-    """429/503 や接続エラーに指数バックオフで再試行する（API のレート制限への配慮）。"""
+    """Retry on 429/503 and connection errors with exponential backoff (to respect API rate limits)."""
     for attempt in range(retries + 1):
         try:
             return fetch(query, max_results)
@@ -122,14 +126,14 @@ def fetch_with_retries(query: str, max_results: int, delay: float, retries: int 
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="arXiv API で産業向け Agentic AI 論文候補を回収する")
-    ap.add_argument("--query", action="append", default=[], help="arXiv API 検索クエリ（繰り返し可）")
-    ap.add_argument("--domain", help="docs/taxonomy.md の領域dir（--angle と併用）")
-    ap.add_argument("--angle", choices=["A", "B"], help="A=直接ターム / B=手法ターム")
-    ap.add_argument("--all-presets", action="store_true", help="領域×角度の全20クエリを実行する")
-    ap.add_argument("--max-results", type=int, default=20, help="各クエリの最大取得件数（既定20）")
-    ap.add_argument("--delay", type=float, default=3.0, help="リクエスト間隔（秒、既定3.0）")
-    ap.add_argument("--out", default="working/arxiv-search/results.json", help="出力JSONパス")
+    ap = argparse.ArgumentParser(description="Collect candidate papers on industrial Agentic AI via the arXiv API")
+    ap.add_argument("--query", action="append", default=[], help="arXiv API search query (repeatable)")
+    ap.add_argument("--domain", help="Domain directory in docs/taxonomy.md (use together with --angle)")
+    ap.add_argument("--angle", choices=["A", "B"], help="A=direct terms / B=method terms")
+    ap.add_argument("--all-presets", action="store_true", help="Run all 20 domain x angle queries")
+    ap.add_argument("--max-results", type=int, default=20, help="Maximum results per query (default 20)")
+    ap.add_argument("--delay", type=float, default=3.0, help="Interval between requests in seconds (default 3.0)")
+    ap.add_argument("--out", default="working/arxiv-search/results.json", help="Output JSON path")
     args = ap.parse_args()
 
     queries: list[tuple[str, str]] = [(q, q) for q in args.query]
@@ -138,10 +142,10 @@ def main() -> int:
     elif args.domain and args.angle:
         key = (args.domain, args.angle)
         if key not in DOMAIN_QUERIES:
-            ap.error(f"未知の割当です: {key}（views: {sorted(DOMAIN_QUERIES)}）")
+            ap.error(f"Unknown combination: {key} (available: {sorted(DOMAIN_QUERIES)})")
         queries.append((f"{key[0]}:{key[1]}", DOMAIN_QUERIES[key]))
     if not queries:
-        ap.error("--query / --domain+--angle / --all-presets のいずれかを指定してください")
+        ap.error("Specify one of --query / --domain+--angle / --all-presets")
 
     known = existing_ids()
     seen: dict[str, dict] = {}
@@ -151,7 +155,7 @@ def main() -> int:
             time.sleep(args.delay)
         try:
             results = fetch_with_retries(query, args.max_results, args.delay)
-        except Exception as e:  # noqa: BLE001 - クエリ単位の失敗を記録して継続する
+        except Exception as e:  # noqa: BLE001 - record the per-query failure and continue
             errors.append(f"{label}: {e}")
             continue
         for paper in results:
@@ -171,7 +175,7 @@ def main() -> int:
         "papers": papers,
     }
     out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"{len(papers)}件を {out_path} に出力（新規 {payload['new_count']} / 既存 {payload['existing_count']} / エラー {len(errors)}）")
+    print(f"Wrote {len(papers)} papers to {out_path} (new {payload['new_count']} / existing {payload['existing_count']} / errors {len(errors)})")
     return 0 if not errors else 1
 
 

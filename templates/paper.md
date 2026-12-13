@@ -11,47 +11,47 @@ status: "candidate"
 url: "https://arxiv.org/abs/0000.00000"
 ---
 
-# <論文タイトル>
+# <Paper title>
 
 - arXiv: <https://arxiv.org/abs/0000.00000>
-- 対象領域: `05-manufacturing-supply-chain-logistics`（製造・サプライチェーン・物流）
-- 対象産業: `manufacturing`
+- Domain: `05-manufacturing-supply-chain-logistics` (Manufacturing, Supply Chain, and Logistics)
+- Industry: `manufacturing`
 
-## 1. 概要 (Summary)
+## 1. Summary
 
-（2〜4文で要約。確認できた範囲のみ書く。）
+(Summarize in 2-4 sentences. Write only what you were able to confirm.)
 
-## 2. 研究課題と動機 (Motivation)
+## 2. Motivation
 
-（どのような産業課題・業務課題を、なぜエージェントで解くのか。）
+(What industrial problem or business problem is addressed, and why solve it with an agent?)
 
-## 3. 対象とする産業課題 (Industrial Problem)
+## 3. Industrial Problem
 
-（現場・組織のどの業務プロセスか。利用者・関係者・既存システムとの関係。）
+(Which business process in the field or organization? Relationship to users, stakeholders, and existing systems.)
 
-## 4. 手法 (Approach)
+## 4. Approach
 
-（エージェント構成：計画、ツール利用、メモリ、マルチエージェント、検証ループ等。図はテキストで記述する。）
+(Agent architecture: planning, tool use, memory, multi-agent, verification loop, etc. Describe any figure in text.)
 
-## 5. 産業現場での位置づけ (Industrial Setting)
+## 5. Industrial Setting
 
-（対象産業・導入段階（PoC／実験運用／本番運用等、確認できた場合のみ）、
-連携システム、人間監督の有無、現場データ・専門家評価の有無。未確認は「未確認」と明記する。）
+(Target industry, deployment stage (PoC / experimental operation / production operation, etc., only if confirmed),
+integrated systems, whether human supervision is present, whether field data and expert evaluation are present. State "Not confirmed" explicitly for unconfirmed items.)
 
-## 6. 評価と結果 (Evaluation)
+## 6. Evaluation
 
-（実験室評価か現場評価か、業務指標・費用・所要時間等。確認できた数値のみ。未確認の数値は書かない。）
+(Laboratory evaluation or field evaluation, business metrics, cost, elapsed time, etc. Only numbers you were able to confirm. Do not write unconfirmed numbers.)
 
-## 7. 貢献と新規性 (Contributions)
+## 7. Contributions
 
-## 8. 限界と前提条件 (Limitations)
+## 8. Limitations
 
-（arXiv 論文は査読前であり得る旨も含め、前提を明記する。単一組織・単一現場の事例である場合はその旨も書く。）
+(State the assumptions explicitly, including that arXiv papers may not have been peer reviewed. If the case is from a single organization or a single site, state that as well.)
 
-## 9. 実務への含意 (Practical Implications)
+## 9. Practical Implications
 
-（産業界での導入・活用に向けた示唆。確認できない導入効果は断定しない。）
+(Implications for adoption and use in industry. Do not assert deployment effects that cannot be confirmed.)
 
-## 10. 関連論文 (Related)
+## 10. Related
 
-（同一リポジトリ内の関連ファイルへの相対リンク。なければ「なし」。）
+(Relative links to related files within the same repository. If none, write "None".)

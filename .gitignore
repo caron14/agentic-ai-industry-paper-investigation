@@ -1,14 +1,14 @@
-# 調査実行時の中間ファイル（候補台帳・割当表）はコミットしない
+# Intermediate files from investigations (candidate ledgers, assignment tables) are not committed
 working/
 __pycache__/
 *.py[cod]
 
-# ローカル環境・OS固有ファイル
+# Local environment and OS-specific files
 .DS_Store
 .env
 .env.*
 
-# ローカル作業用メモ・設定
+# Local working notes and configuration
 .opencode/
 AGENTS.md
 CLAUDE.md
