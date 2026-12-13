@@ -1,52 +1,52 @@
-# 領域定義 (taxonomy)
+# Domain definitions (taxonomy)
 
-各論文は primary domain を1つだけ持ち、配置先は `papers/<domain>/` とする。
-primary domain は「論文の主貢献が、どの産業業務・現場課題を対象とするか」で決める。
-何を自律実行させるか（ツール利用・マルチエージェント等）や研究手法は横断テーマとして `tags` で表す。
+Each paper has exactly one primary domain, and is placed in `papers/<domain>/`.
+The primary domain is determined by "which industry's work / field problem the paper's main contribution targets".
+What is made to run autonomously (tool use, multi-agent, etc.) and the research method are cross-cutting themes, expressed in `tags`.
 
-## primary domain の決定規則
+## Rules for deciding the primary domain
 
-1. 特定の業務・産業ドメインが主対象なら `02`〜`08` および `10` の該当領域を選ぶ（横断的な導入知見が主貢献の場合は除く）。
-2. 複数ドメインにまたがる場合は、事例・評価・データの中心がどこにあるかで選ぶ。
-3. ドメインをまたぐ総論・導入フレームワーク・成熟度・費用対効果の整理が主貢献なら `01-foundations`。
-4. ドメインをまたぐ導入・運用・評価・ガバナンスの実践知見が主貢献なら `09-deployment-evaluation-governance`。
-   特定ドメインの現場で検証されたものであれば、そのドメイン（`02`〜`08`、`10`）を優先し、
-   導入・運用の観点は `tags` で表す。
-5. 小売事業者の事業運営（商品・店舗・EC店舗運営）が主対象なら `10-retail` を選ぶ。
-   小売業の論文でも顧客対応・営業支援が主対象なら `04-customer-and-commerce` とし、`industry` は `retail` とする。
+1. If a specific business / industry domain is the main target, choose the corresponding domain among `02` to `08` and `10` (except when cross-domain adoption findings are the main contribution).
+2. If it spans multiple domains, choose based on where the center of the cases, evaluation, and data lies.
+3. If the main contribution is a cross-domain survey, adoption framework, maturity, or cost-effectiveness review, use `01-foundations`.
+4. If the main contribution is cross-domain practical knowledge on deployment, operations, evaluation, and governance, use `09-deployment-evaluation-governance`.
+   If it was verified in a specific domain's field, prioritize that domain (`02` to `08`, `10`), and
+   express the deployment/operations perspective in `tags`.
+5. If the main target is a retailer's business operations (products, stores, EC store operations), choose `10-retail`.
+   Even for a retail paper, if customer support / sales support is the main target, use `04-customer-and-commerce` and set `industry` to `retail`.
 
-| dir | 領域 | 対象とする産業課題 | 対象外の境界例 |
+| dir | Domain | Industrial problems covered | Out-of-scope boundary examples |
 |---|---|---|---|
-| `01-foundations` | 総論・導入フレームワーク | 産業応用のサーベイ、導入成熟度・ROIの枠組み、企業向けリファレンスアーキテクチャ、採用・定着の要因分析 | 汎用エージェントのサーベイ（産業事例の整理がないもの） |
-| `02-software-and-it-operations` | ソフトウェア開発・IT運用 | 企業開発でのコーディング/テスト支援、レガシー近代化、障害対応・DevOps・IT運用の自動化 | 公開ベンチマークのみでの性能評価（現場・企業環境での検証なし） |
-| `03-enterprise-knowledge-work` | 企業知識・文書・業務支援 | 社内検索・ナレッジ活用、文書処理ワークフロー、調査・企画等の知識労働、人事・調達・管理部門の業務支援 | エージェントループのない単発RAG／要約の適用 |
-| `04-customer-and-commerce` | 顧客対応・営業・コマース | コンタクトセンター、顧客サポート、カスタマーサクセス、営業・マーケティング、ECの顧客対応・運営支援 | 消費者向け汎用チャットボット（業務プロセスとしての検証なし）、小売事業者の商品・店舗運営が主対象の論文（`10`） |
-| `05-manufacturing-supply-chain-logistics` | 製造・サプライチェーン・物流 | 生産計画、品質検査、設備保全、現場作業支援、供給・在庫・倉庫・配送計画 | 設備や業務と結びつかないシミュレーション上のロボット制御 |
-| `06-energy-infrastructure-mobility` | エネルギー・インフラ・交通 | 電力・エネルギー運用、通信ネットワーク運用、交通・モビリティ、建設、農業等の現場運用 | 個別ドメインの予測モデルで、エージェントによる業務実行を伴わないもの |
-| `07-healthcare-and-life-sciences` | 医療・ライフサイエンス | 診療・病院運用の支援、医療事務、臨床ワークフロー、製薬・ライフサイエンスの研究開発プロセス | 診断精度のみのモデル評価（業務プロセスへの組み込み・専門家評価なし） |
-| `08-finance-insurance-legal-public` | 金融・保険・法務・公共 | 金融・保険の業務処理と審査、法務・コンプライアンス業務、規制対応、行政・公共サービスの業務運用 | 市場予測等の単一タスク予測で、エージェント業務がないもの |
-| `09-deployment-evaluation-governance` | 導入・運用・評価・ガバナンス | 本番導入経験、現場評価・モニタリング、人間監督（human-in-the-loop）の設計、安全性・セキュリティ・準拠、コストと信頼性の運用 | 特定産業利用と結びつかない汎用AgentOps / MLOps |
-| `10-retail` | 小売業 | 店舗運営、商品計画・マーチャンダイジング、店舗発注・棚卸・陳列、価格・販促の企画運用、EC店舗運営、店内作業支援 | 顧客対応・営業・マーケティング自体が主貢献の論文（`04` を優先）、物流・サプライチェーン全体が主貢献の論文（`05`） |
+| `01-foundations` | Foundations and Adoption Frameworks | Surveys of industrial applications, frameworks for adoption maturity and ROI, reference architectures for enterprises, analysis of adoption and establishment factors | Surveys of generic agents (with no organization of industrial cases) |
+| `02-software-and-it-operations` | Software Development and IT Operations | Coding/test support in enterprise development, legacy modernization, incident response and automation of DevOps / IT operations | Performance evaluation using only public benchmarks (with no verification in a field / enterprise environment) |
+| `03-enterprise-knowledge-work` | Enterprise Knowledge, Documents, and Business Support | Internal search and knowledge use, document processing workflows, knowledge work such as research and planning, business support for HR, procurement, and administrative departments | Single-shot RAG / summarization applications with no agent loop |
+| `04-customer-and-commerce` | Customer Support, Sales, and Commerce | Contact centers, customer support, customer success, sales and marketing, EC customer support and operations support | Generic consumer-facing chatbots (with no verification as a business process), papers whose main target is a retailer's product/store operations (`10`) |
+| `05-manufacturing-supply-chain-logistics` | Manufacturing, Supply Chain, and Logistics | Production planning, quality inspection, equipment maintenance, field work support, supply, inventory, warehouse, and delivery planning | Robot control in simulation not tied to equipment or business operations |
+| `06-energy-infrastructure-mobility` | Energy, Infrastructure, and Mobility | Power and energy operations, communications network operations, transport and mobility, construction, agriculture, and other field operations | Prediction models for individual domains that involve no agent-based execution of business tasks |
+| `07-healthcare-and-life-sciences` | Healthcare and Life Sciences | Support for diagnosis and hospital operations, medical administration, clinical workflows, R&D processes in pharmaceuticals and life sciences | Model evaluation based only on diagnostic accuracy (with no embedding into business processes / expert evaluation) |
+| `08-finance-insurance-legal-public` | Finance, Insurance, Legal, and Public Sector | Business processing and review in finance and insurance, legal and compliance work, regulatory responses, business operations of administrative and public services | Single-task predictions such as market prediction, with no agent work |
+| `09-deployment-evaluation-governance` | Deployment, Operations, Evaluation, and Governance | Production deployment experience, field evaluation and monitoring, human-in-the-loop design, safety, security, and compliance, operations for cost and reliability | Generic AgentOps / MLOps not tied to a specific industry use |
+| `10-retail` | Retail | Store operations, product planning and merchandising, store ordering, inventory, and display, pricing and promotion planning and operations, EC store operations, in-store work support | Papers whose main contribution is customer support, sales, or marketing itself (prioritize `04`), papers whose main contribution is overall logistics / supply chain (`05`) |
 
-## `industry`（frontmatter）の分類
+## Classification of `industry` (frontmatter)
 
-論文の主対象産業を1つ入れる。複数産業にまたがる横断研究は `cross-industry` とする。
+Enter one main target industry for the paper. For cross-industry research spanning multiple industries, use `cross-industry`.
 
 `software-it`, `enterprise-services`, `customer-commerce`, `retail`, `manufacturing`, `supply-chain-logistics`,
 `energy`, `infrastructure-telecom`, `transport-mobility`, `construction`, `agriculture`,
 `healthcare`, `life-sciences`, `finance`, `insurance`, `legal`, `public-sector`, `cross-industry`
 
-## タグ一覧（横断テーマ）
+## Tag list (cross-cutting themes)
 
 `survey`, `case-study`, `field-study`, `pilot`, `production-deployment`, `industry-collaboration`,
 `multi-agent`, `tool-use`, `rag-agent`, `coding-agent`, `human-in-the-loop`,
 `evaluation`, `reliability`, `security`, `privacy`, `compliance`, `cost-optimization`, `roi`,
 `robotics`, `digital-twin`, `legacy-modernization`, `customer-support`, `document-workflow`
 
-- 導入段階（`pilot`, `production-deployment` 等）は abs／本文で確認できた場合のみ付ける。
-- 産業分類は `tags` ではなく `industry` フィールドで表す。
+- Apply an adoption stage (`pilot`, `production-deployment`, etc.) only when it could be confirmed in the abstract / full text.
+- Express industry classification with the `industry` field, not in `tags`.
 
-## 領域の新設・変更
+## Adding or changing domains
 
-- 新領域は「同種の論文が複数あり、タグでは表現できない」場合のみ本ファイルに定義して新設する。
-- 一度論文を配置した領域名は変更しない（変更する場合は全ファイルの移設と frontmatter 更新を同時に行う）。
+- Add a new domain to this file only when "there are multiple papers of the same kind, and they cannot be expressed with tags".
+- Do not rename a domain once papers have been placed in it (if renaming, move all files and update the frontmatter at the same time).

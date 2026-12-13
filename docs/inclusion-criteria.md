@@ -1,66 +1,66 @@
-# 採用基準 (inclusion criteria)
+# Inclusion criteria
 
-## 必須条件（すべて満たすもののみ登録する）
+## Mandatory conditions (register only papers meeting all of these)
 
-1. **arXiv 論文である**：`https://arxiv.org/abs/<id>` で実在を確認でき、誰でもアクセス可能である。
-2. **Agentic AI が主テーマである**：LLM 等に基づくエージェントが、複数ステップの計画・ツール利用・
-   環境/システム操作・結果検証のループを持ち、自律的に業務タスクを実行する研究であること。
-   単発のプロンプト生成・分類・要約・RAG（エージェントループなし）は対象としない。
-3. **産業利用が主テーマである**：実際の産業業務・現場・組織プロセスへの適用、導入、実証、事例研究、
-   現場での評価のいずれかが主貢献であること（下記チェックリスト参照）。
-4. **重複しない**：同じ `arxiv_id` が `papers/index.yaml` に既に存在しない。
+1. **It is an arXiv paper**: its existence can be confirmed at `https://arxiv.org/abs/<id>`, and it is accessible to anyone.
+2. **Agentic AI is the main theme**: research in which an agent based on an LLM or similar runs a loop of multi-step planning, tool use,
+   environment/system operation, and result verification, and autonomously executes business tasks.
+   Single-shot prompt generation, classification, summarization, or RAG (with no agent loop) is not in scope.
+3. **Industrial use is the main theme**: application, deployment, demonstration, case study, or field evaluation
+   for actual industrial work, field operations, or organizational processes is a main contribution (see the checklist below).
+4. **It is not a duplicate**: the same `arxiv_id` does not already exist in `papers/index.yaml`.
 
-## 「産業利用」の定義
+## Definition of "industrial use"
 
-本リポジトリでいう産業利用とは、企業・組織の実務、現場作業、生産/運用プロセス、
-専門家ワークフロー等への組み込みを対象とする研究をいう。著者が産業界所属であることは必須ではない。
-アカデミアの研究でも、産業現場のデータ・業務プロセス・システム連携・専門家による評価・
-現場実証のいずれかが abs ページ（必要に応じて本文）で確認できれば対象となり得る。
+In this repository, industrial use means research targeting embedding into the practical work of companies and organizations, field work, production/operations processes,
+expert workflows, and the like. It is not mandatory that the authors belong to industry.
+Even academic research can be in scope if field data, business processes, system integration, expert evaluation,
+or a field demonstration can be confirmed in the abstract page (or, if necessary, the full text).
 
-逆に、要約に「〜への応用が期待される」とあるだけでは産業利用とはみなさない。
+Conversely, a statement in the summary that something is merely "expected to be applied to ..." is not considered industrial use.
 
-## チェックリスト（abs ページのタイトル・要約で判定する。必要に応じて本文も確認する）
+## Checklist (judge from the title and abstract on the abs page; check the full text if necessary)
 
-- [ ] エージェントループ（計画／ツール利用／環境操作／検証・再試行）を伴う Agentic AI か？
-- [ ] 対象が実際の業務・現場・組織プロセス（職種、ワークフロー、設備、顧客対応等）として特定されているか？
-- [ ] 産業文脈の証跡があるか？（現場データ、導入事例、企業システム連携、専門家評価、
-      実運用環境での評価、経営/運用指標のいずれか）
-- [ ] 単なる汎用ベンチマークや実験室環境での評価だけで完結していないか？
-- [ ] 汎用の運用管理（AgentOps / MLOps 等）が主貢献で、特定の産業利用と結びついていない論文ではないか？
+- [ ] Is it Agentic AI with an agent loop (planning / tool use / environment operation / verification and retry)?
+- [ ] Is the target specified as an actual business, field, or organizational process (job type, workflow, equipment, customer support, etc.)?
+- [ ] Is there evidence of an industrial context? (any of: field data, deployment cases, enterprise system integration, expert evaluation,
+      evaluation in a real operating environment, management/operational metrics)
+- [ ] Is it not completed solely by a generic benchmark or evaluation in a laboratory environment?
+- [ ] Is it not a paper whose main contribution is generic operations management (AgentOps / MLOps, etc.) not tied to a specific industrial use?
 
-## 除外例
+## Exclusion examples
 
-- 汎用エージェントの推論・メモリ・ツール利用の能力向上やベンチマーク提案で、
-  産業現場・業務文脈での検証・事例がないもの（例：一般環境向けベンチマークのみの論文）
-- 消費者向けアシスタント、ゲーム、シミュレーション環境のみを対象とするもの
-- 古典的な強化学習エージェント等、LLM に基づく Agentic AI ではないもの
-  （ただし産業現場のロボット／設備と、LLM エージェントによる計画・指示が結びつく研究は対象となり得る）
-- フレームワーク／SDK の提案で、玩具デモや実験室ベンチマークのみで産業事例がないもの
-- LLM を分類器・抽出器・生成器として産業データに適用しただけで、エージェントループのないもの
-- 産業界への「潜在的応用可能性」の言及のみで、業務課題・現場・評価が特定されないもの
-- arXiv 以外の会議・ジャーナル・企業ブログ・ホワイトペーパー（オープンアクセスでも対象外）
-- 証跡を伴わない意見・展望のみの論文（産業応用のサーベイは、事例・実装・評価の知見を
-  体系的に整理している場合に限り `01-foundations` として対象とする）
+- Proposals to improve generic agent reasoning, memory, or tool use, or benchmark proposals,
+  with no verification or cases in an industrial field / business context (e.g., papers with only a benchmark for a general environment)
+- Things targeting only consumer-facing assistants, games, or simulation environments
+- Things that are not LLM-based Agentic AI, such as classical reinforcement learning agents
+  (however, research tying industrial field robots/equipment to planning/instructions from an LLM agent can be in scope)
+- Framework / SDK proposals with only toy demos or laboratory benchmarks and no industrial cases
+- Applying an LLM as a classifier, extractor, or generator to industrial data, with no agent loop
+- Papers that merely mention "potential applications" in industry, without specifying a business problem, field, or evaluation
+- Conferences, journals, corporate blogs, and white papers other than arXiv (out of scope even if open access)
+- Opinion or outlook papers with no evidence (surveys of industrial applications are in scope as `01-foundations` only when they systematically organize
+  knowledge from cases, implementations, and evaluations)
 
-## 検索式の例
+## Search query examples
 
-arXiv 上で次を組み合わせて検索し、abs ページで上記チェックを行う。
-機械的な候補収集には `scripts/arxiv_search.py`（arXiv API）も使える。
-その結果は候補であり、abs ページでの検証と上記チェックリストの判定を経てから採用する。
+Combine the following to search arXiv, and run the above checklist on the abs page.
+Mechanical candidate collection can also use `scripts/arxiv_search.py` (arXiv API).
+Treat the results as candidates, and adopt a paper only after verification on the abs page and judgment against the above checklist.
 
-- 共通の核：`all:"agentic AI"`, `all:"AI agent"`, `all:"LLM agent"`, `all:"multi-agent" AND all:LLM`
-- 産業の修飾語：`all:industry`, `all:industrial`, `all:enterprise`, `all:workplace`,
+- Common core: `all:"agentic AI"`, `all:"AI agent"`, `all:"LLM agent"`, `all:"multi-agent" AND all:LLM`
+- Industry modifiers: `all:industry`, `all:industrial`, `all:enterprise`, `all:workplace`,
   `all:production`, `all:deployment`, `all:"case study"`, `all:"field study"`, `all:business operations`
-- 領域別：`coding agent`（企業開発）, `customer support`, `manufacturing`, `healthcare`, `finance`,
-  `supply chain`, `IT operations`, `document processing` 等
+- Domain-specific: `coding agent` (enterprise development), `customer support`, `manufacturing`, `healthcare`, `finance`,
+  `supply chain`, `IT operations`, `document processing`, etc.
 
-## 導入段階の扱い
+## Handling of adoption stages
 
-論文ごとに PoC／実験運用／本番運用など導入段階が異なる場合がある。
-frontmatter や本文では、abs／本文で確認できた範囲のみを `production-deployment`、
-`pilot`、`case-study`、`field-study` 等のタグ付け対象とし、未確認の場合はその旨を明記する。
+Adoption stages differ by paper (PoC / pilot operation / production operation, etc.).
+In frontmatter and body text, apply tags such as `production-deployment`,
+`pilot`, `case-study`, and `field-study` only to the extent confirmed in the abstract / full text, and state explicitly when something is unconfirmed.
 
-## ライセンスについて
+## About licensing
 
-arXiv 公開は「誰でも読める」ことを意味するが、再配布ライセンスは論文ごとに異なる。
-本リポジトリは本文・PDFを同梱せずリンクのみを記録するため、この問題を回避している。
+arXiv publication means "readable by anyone", but redistribution licenses differ by paper.
+This repository avoids this issue by including no full text or PDFs and recording only links.
