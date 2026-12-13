@@ -26,8 +26,8 @@
   `domain`, `industry`, `tags`, `status`, `url`
   - `industry` は `docs/taxonomy.md` の産業分類から1つ（横断研究は `cross-industry`）。
 - 本文は `templates/paper.md` の固定見出しをそのまま使う（見出し名を変更しない）。
-- `domain` は `docs/taxonomy.md` に定義された9領域のいずれか1つ。
-  業務ドメイン（`02`〜`08`）と横断テーマ（`01`, `09`）の判断は taxonomy の決定規則に従う。
+- `domain` は `docs/taxonomy.md` に定義された10領域のいずれか1つ。
+  業務ドメイン（`02`〜`08`、`10`）と横断テーマ（`01`, `09`）の判断は taxonomy の決定規則に従う。
 
 ## 4. Subagent を使った並列調査
 

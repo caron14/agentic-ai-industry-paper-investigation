@@ -46,6 +46,8 @@ DOMAIN_QUERIES: dict[tuple[str, str], str] = {
     ("08-finance-insurance-legal-public", "B"): '(all:"AI agent" OR all:"LLM agent") AND (all:legal OR all:compliance OR all:"public sector" OR all:government) AND (all:enterprise OR all:industry OR all:workplace)',
     ("09-deployment-evaluation-governance", "A"): '(all:"AI agent" OR all:"LLM agent") AND (all:deployment OR all:production) AND (all:enterprise OR all:industrial OR all:industry)',
     ("09-deployment-evaluation-governance", "B"): '(all:"AI agent" OR all:"LLM agent") AND (all:"human-in-the-loop" OR all:governance OR all:security OR all:reliability OR all:evaluation) AND (all:enterprise OR all:industrial OR all:workplace)',
+    ("10-retail", "A"): '(all:"AI agent" OR all:"LLM agent" OR all:"agentic AI") AND (all:retail OR all:"retail store" OR all:store operations)',
+    ("10-retail", "B"): '(all:"AI agent" OR all:"LLM agent") AND (all:merchandising OR all:inventory OR all:pricing OR all:"shelf" OR all:ecommerce) AND (all:retail OR all:store OR all:shop)',
 }
 
 ID_RE = re.compile(r"(\d{4}\.\d{4,5})(?:v(\d+))?$")
@@ -124,7 +126,7 @@ def main() -> int:
     ap.add_argument("--query", action="append", default=[], help="arXiv API 検索クエリ（繰り返し可）")
     ap.add_argument("--domain", help="docs/execution.md の領域dir（--angle と併用）")
     ap.add_argument("--angle", choices=["A", "B"], help="A=直接ターム / B=手法ターム")
-    ap.add_argument("--all-presets", action="store_true", help="領域×角度の全18クエリを実行する")
+    ap.add_argument("--all-presets", action="store_true", help="領域×角度の全20クエリを実行する")
     ap.add_argument("--max-results", type=int, default=20, help="各クエリの最大取得件数（既定20）")
     ap.add_argument("--delay", type=float, default=3.0, help="リクエスト間隔（秒、既定3.0）")
     ap.add_argument("--out", default="working/arxiv-search/results.json", help="出力JSONパス")

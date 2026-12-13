@@ -21,7 +21,7 @@ OpenCode 上の定義は `.opencode/agents/agentic-{scout,researcher,verifier}.m
 
 ```text
 Wave 0  Scaffold   Orchestrator が骨格・台帳を用意（完了: 本リポジトリの初期ファイル群）
-Wave 1  Scout      9領域 × 2角度 = 18 Scout を完全並列起動
+Wave 1  Scout      10領域 × 2角度 = 20 Scout を完全並列起動
 Wave 1.5 割当      Orchestrator が候補を重複排除・採用判定し、台帳(working/)を作成
 Wave 2  Researcher 論文3件/エージェント のバッチで並列起動（割当IDと出力パスは台帳で固定）
 Wave 3  Verifier   1領域/エージェント で並列検証（執筆担当とは別エージェントが担当）
@@ -48,12 +48,13 @@ Wave 5  Aggregate  Orchestrator が build_index.py / validate.py で集約・検
 | `07-healthcare-and-life-sciences` | `"agentic AI" healthcare/medical/clinical` | `"AI agent" drug discovery/pharma/life sciences` |
 | `08-finance-insurance-legal-public` | `"agentic AI" finance/insurance/banking` | `"AI agent" legal/compliance/public sector` |
 | `09-deployment-evaluation-governance` | `"AI agent" production deployment enterprise` | `"AI agent" human-in-the-loop/governance/security enterprise` |
+| `10-retail` | `"AI agent" retail/store operations` | `"AI agent" merchandising/inventory/pricing retail` |
 
 各 Scout は abs ページで検証済みの候補を「採用候補 = 目標件数、予備 = 目標件数の6割以上」を目安に返す。
 予備が多いほど、Researcher の却下時に Wave 1.5 を介さず補充できる。
 
 Wave 1.5 では Scout の結果に加えて、`scripts/arxiv_search.py`（arXiv API・標準ライブラリのみ）で候補を機械的に補完できる。
-例：`python3 scripts/arxiv_search.py --domain 05-manufacturing-supply-chain-logistics --angle A --max-results 50`、全18クエリは `--all-presets`。
+例：`python3 scripts/arxiv_search.py --domain 05-manufacturing-supply-chain-logistics --angle A --max-results 50`、全20クエリは `--all-presets`。
 出力は `working/arxiv-search/results.json`（gitignore対象）で、登録済みIDには `existing: true` が付く。
 候補が産業利用の基準を満たすかは、この結果だけでは判定せず、必ず abs ページでの検証とチェックリスト判定を経る。
 リクエスト間隔は既定3秒（429/503時は指数バックオフで再試行）──取得は直列に行い、選別・執筆・検証を並列化する。
@@ -110,7 +111,7 @@ Orchestrator のみが書き、Wave をまたいだ状態管理に使う。
 
 ## 8. 件数を最大化するレバー
 
-- 探索を領域×角度で18並列化し、候補の取りこぼしを減らす
+- 探索を領域×角度で20並列化し、候補の取りこぼしを減らす
 - 予備候補を採用枠の6割以上確保し、却下による欠損を即時補充する
 - Researcher のバッチを3件に固定する（1件/人は割当 overhead が大きく、5件超は検証精度が落ちやすい）
 - Verifier も領域並列にし、執筆と検証を同時に進める

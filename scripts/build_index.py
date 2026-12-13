@@ -26,6 +26,7 @@ DOMAINS: dict[str, tuple[str, str]] = {
     "07-healthcare-and-life-sciences": ("07", "医療・ライフサイエンス"),
     "08-finance-insurance-legal-public": ("08", "金融・保険・法務・公共"),
     "09-deployment-evaluation-governance": ("09", "導入・運用・評価・ガバナンス"),
+    "10-retail": ("10", "小売業"),
 }
 
 REQUIRED_FIELDS = ["arxiv_id", "arxiv_version", "title", "authors", "year", "domain", "industry", "status", "url"]
