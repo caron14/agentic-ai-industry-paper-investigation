@@ -1,0 +1,16 @@
+# 調査実行時の中間ファイル（候補台帳・割当表）はコミットしない
+working/
+__pycache__/
+*.py[cod]
+
+# ローカル環境・OS固有ファイル
+.DS_Store
+.env
+.env.*
+
+# ローカル作業用メモ・設定
+.opencode/
+AGENTS.md
+CLAUDE.md
+docs/execution.md
+docs/prompts/

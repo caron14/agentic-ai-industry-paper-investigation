@@ -1,0 +1,12 @@
+# 論文追加ワークフロー
+
+新しい論文を1件追加する場合の手順は次のとおりです。
+
+1. `docs/inclusion-criteria.md` の必須条件・チェックリストを確認する。
+2. arXiv abs ページを取得し、`arxiv_id` / タイトル / 著者 / 年 / バージョンを確認する。
+3. `papers/index.yaml` と `papers/` 配下で `arxiv_id` の重複を確認する。
+4. `docs/taxonomy.md` の決定規則に従い primary domain と `industry` を1つずつ決める。
+5. `templates/paper.md` をコピーして `papers/<domain>/<arxiv-id>-<slug>.md` を作成し、frontmatter と本文を埋める。
+   導入段階（PoC／実験運用／本番運用等）は確認できた場合のみ書く。
+6. `python3 scripts/build_index.py` で `papers/index.yaml` と README 論文リストを再生成する。
+7. `python3 scripts/validate.py` で重複・必須項目・リンク整合を検証する。

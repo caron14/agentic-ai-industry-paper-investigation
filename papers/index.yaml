@@ -1,0 +1,849 @@
+# 生成物: scripts/build_index.py により自動生成。手編集禁止。
+papers:
+  - arxiv_id: 2602.10122
+    arxiv_version: v1
+    title: "A Practical Guide to Agentic AI Transition in Organizations"
+    authors: ["Eranga Bandara", "Ross Gore", "Sachin Shetty", "Sachini Rajapakse", "Isurunima Kularathna", "Pramoda Karunarathna", "Ravi Mukkamala", "Peter Foytik", "Safdar H. Bouk", "Abdul Rahman", "Xueping Liang", "Amin Hass", "Tharaka Hewa", "Ng Wee Keong", "Kasun De Zoysa", "Aruna Withanage", "Nilaan Loganathan"]
+    year: 2026
+    domain: 01-foundations
+    industry: cross-industry
+    tags: ["case-study", "multi-agent", "tool-use", "human-in-the-loop"]
+    status: candidate
+    url: https://arxiv.org/abs/2602.10122
+    file: papers/01-foundations/2602.10122-a-practical-guide-to-agentic-ai-transition-in-organizations.md
+  - arxiv_id: 2610.14818
+    arxiv_version: v1
+    title: "A Reference Architecture for Integrating Agentic AI into Enterprise Software: Responsibilities, Interactions, and Variability"
+    authors: ["Mingqin Yu", "Fethi Rabhi", "Liming Zhu", "Qinghua Lu"]
+    year: 2026
+    domain: 01-foundations
+    industry: finance
+    tags: ["case-study", "tool-use", "human-in-the-loop", "security", "compliance", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2610.14818
+    file: papers/01-foundations/2610.14818-a-reference-architecture-for-integrating-agentic-ai-into.md
+  - arxiv_id: 2605.14675
+    arxiv_version: v2
+    title: "Agentic AI in Industry: Adoption Level and Deployment Barriers"
+    authors: ["Spyridon Alvanakis Apostolou", "Jan Bosch", "Helena Holmström Olsson"]
+    year: 2026
+    domain: 01-foundations
+    industry: cross-industry
+    tags: ["field-study", "production-deployment", "human-in-the-loop", "reliability", "privacy"]
+    status: candidate
+    url: https://arxiv.org/abs/2605.14675
+    file: papers/01-foundations/2605.14675-agentic-ai-in-industry-adoption-level-and-deployment.md
+  - arxiv_id: 2604.00189
+    arxiv_version: v1
+    title: "Making Sense of AI Agents Hype: Adoption, Architectures, and Takeaways from Practitioners"
+    authors: ["Ruoyu Su", "Matteo Esposito", "Roberta Capuano", "Rafiullah Omar", "June Sallou", "Henry Muccini", "Davide Taibi"]
+    year: 2026
+    domain: 01-foundations
+    industry: cross-industry
+    tags: ["survey", "multi-agent", "tool-use", "evaluation", "reliability"]
+    status: candidate
+    url: https://arxiv.org/abs/2604.00189
+    file: papers/01-foundations/2604.00189-making-sense-of-ai-agents-hype-adoption-architectures-and.md
+  - arxiv_id: 2510.17491
+    arxiv_version: v1
+    title: "Empowering Real-World: A Survey on the Technology, Practice, and Evaluation of LLM-driven Industry Agents"
+    authors: ["Yihong Tang", "Kehai Chen", "Liang Yue", "Jinxin Fan", "Caishen Zhou", "Xiaoguang Li", "Yuyang Zhang", "Mingming Zhao", "Shixiong Kai", "Kaiyang Guo", "Xingshan Zeng", "Wenjing Cun", "Lifeng Shang", "Min Zhang"]
+    year: 2025
+    domain: 01-foundations
+    industry: cross-industry
+    tags: ["survey", "evaluation", "multi-agent", "tool-use"]
+    status: candidate
+    url: https://arxiv.org/abs/2510.17491
+    file: papers/01-foundations/2510.17491-empowering-real-world-a-survey-on-the-technology-practice.md
+  - arxiv_id: 2512.02228
+    arxiv_version: v1
+    title: "STRIDE: A Systematic Framework for Selecting AI Modalities -- Agentic AI, AI Assistants, or LLM Calls"
+    authors: ["Shubhi Asthana", "Bing Zhang", "Chad DeLuca", "Ruchi Mahindru", "Hima Patel"]
+    year: 2025
+    domain: 01-foundations
+    industry: cross-industry
+    tags: ["evaluation", "cost-optimization", "human-in-the-loop", "compliance"]
+    status: candidate
+    url: https://arxiv.org/abs/2512.02228
+    file: papers/01-foundations/2512.02228-stride-a-systematic-framework-for-selecting-ai-modalities.md
+  - arxiv_id: 2506.02055
+    arxiv_version: v1
+    title: "Will Agents Replace Us? Perceptions of Autonomous Multi-Agent AI"
+    authors: ["Nikola Balic"]
+    year: 2025
+    domain: 01-foundations
+    industry: cross-industry
+    tags: ["survey", "multi-agent", "compliance"]
+    status: candidate
+    url: https://arxiv.org/abs/2506.02055
+    file: papers/01-foundations/2506.02055-will-agents-replace-us-perceptions-of-autonomous-multi-agent.md
+  - arxiv_id: 2604.09805
+    arxiv_version: v1
+    title: "Building an Internal Coding Agent at Zup: Lessons and Open Questions"
+    authors: ["Gustavo Pinto", "Pedro Eduardo de Paula Naves", "Ana Paula Camargo", "Marselle Silva"]
+    year: 2026
+    domain: 02-software-and-it-operations
+    industry: software-it
+    tags: ["case-study", "production-deployment", "coding-agent", "tool-use", "human-in-the-loop", "security", "reliability"]
+    status: candidate
+    url: https://arxiv.org/abs/2604.09805
+    file: papers/02-software-and-it-operations/2604.09805-building-an-internal-coding-agent-at-zup-lessons-and-open.md
+  - arxiv_id: 2610.07289
+    arxiv_version: v1
+    title: "Catching Developers in the Flow: Low-Latency Agentic Program Repair at Google Scale"
+    authors: ["Celal Ziftci", "Spencer Greene", "Ray Liu", "Livio Dalloro", "Lorenzo Dini"]
+    year: 2026
+    domain: 02-software-and-it-operations
+    industry: software-it
+    tags: ["production-deployment", "case-study", "coding-agent", "human-in-the-loop", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2610.07289
+    file: papers/02-software-and-it-operations/2610.07289-catching-developers-in-the-flow-low-latency-agentic-program.md
+  - arxiv_id: 2612.06202
+    arxiv_version: v1
+    title: "Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations"
+    authors: ["Pantazis Deligiannis", "Rahee Ghosh Peshawaria", "Gabriela Martinez Sanchez", "Galen Hunt"]
+    year: 2026
+    domain: 02-software-and-it-operations
+    industry: software-it
+    tags: ["coding-agent", "multi-agent", "human-in-the-loop", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2612.06202
+    file: papers/02-software-and-it-operations/2612.06202-compose-orchestrating-coding-agents-for-large-scale-multi.md
+  - arxiv_id: 2611.05457
+    arxiv_version: v1
+    title: "Hybrid LLM-Deterministic Pipelines for Enterprise-Scale Code Migration at Bloomberg"
+    authors: ["Mario Corchero", "David Williams", "Laszlo Kiss Kollar", "Haowen Liu", "Shivam Bairoliya", "Gala Malbasic", "Serkan Kirbas", "Federica Sarro"]
+    year: 2026
+    domain: 02-software-and-it-operations
+    industry: software-it
+    tags: ["production-deployment", "case-study", "coding-agent", "evaluation", "human-in-the-loop"]
+    status: candidate
+    url: https://arxiv.org/abs/2611.05457
+    file: papers/02-software-and-it-operations/2611.05457-hybrid-llm-deterministic-pipelines-for-enterprise-scale-code.md
+  - arxiv_id: 2606.06752
+    arxiv_version: v3
+    title: "Pomona: Continuous Code Quality Improvement via Small, Agentic Pull Requests at Bloomberg"
+    authors: ["David Williams", "Angelos Evripiotis", "Serkan Kirbas", "Harry Morgan", "Sergey Magidovich", "Peter Wainwright", "Federica Sarro"]
+    year: 2026
+    domain: 02-software-and-it-operations
+    industry: software-it
+    tags: ["case-study", "coding-agent", "human-in-the-loop", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2606.06752
+    file: papers/02-software-and-it-operations/2606.06752-pomona-continuous-code-quality-improvement-via-small-agentic.md
+  - arxiv_id: 2607.07052
+    arxiv_version: v1
+    title: "Progressive Crystallization: Turning Agent Exploration into Deterministic, Lower-Cost Workflows in Production"
+    authors: ["Arun Malik"]
+    year: 2026
+    domain: 02-software-and-it-operations
+    industry: software-it
+    tags: ["production-deployment", "cost-optimization", "human-in-the-loop", "reliability"]
+    status: candidate
+    url: https://arxiv.org/abs/2607.07052
+    file: papers/02-software-and-it-operations/2607.07052-progressive-crystallization-turning-agent-exploration-into.md
+  - arxiv_id: 2612.15607
+    arxiv_version: v1
+    title: "Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market"
+    authors: ["Remo H. Jansen", "Sarah Kellerman", "Barry Owens", "Anthony Siggers", "Kiara McFadden"]
+    year: 2026
+    domain: 02-software-and-it-operations
+    industry: insurance
+    tags: ["case-study", "coding-agent", "multi-agent", "human-in-the-loop", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2612.15607
+    file: papers/02-software-and-it-operations/2612.15607-rebuilding-an-enterprise-software-development-lifecycle.md
+  - arxiv_id: 2608.00122
+    arxiv_version: v1
+    title: "Shared Organizational Memory for Enterprise Coding Agents: System Design and Deployment Snapshot"
+    authors: ["Harsh Rao Dhanyamraju", "Leonidas Raghav"]
+    year: 2026
+    domain: 02-software-and-it-operations
+    industry: software-it
+    tags: ["production-deployment", "coding-agent", "human-in-the-loop", "security", "privacy"]
+    status: candidate
+    url: https://arxiv.org/abs/2608.00122
+    file: papers/02-software-and-it-operations/2608.00122-shared-organizational-memory-for-enterprise-coding-agents.md
+  - arxiv_id: 2508.03487
+    arxiv_version: v1
+    title: "BitsAI-Fix: LLM-Driven Approach for Automated Lint Error Resolution in Practice"
+    authors: ["Yuanpeng Li", "Qi Long", "Zhiyuan Yao", "Jian Xu", "Lintao Xie", "Xu He", "Lu Geng", "Xin Han", "Yueyan Chen", "Wenbo Duan"]
+    year: 2025
+    domain: 02-software-and-it-operations
+    industry: software-it
+    tags: ["production-deployment", "coding-agent", "evaluation", "reliability"]
+    status: candidate
+    url: https://arxiv.org/abs/2508.03487
+    file: papers/02-software-and-it-operations/2508.03487-bitsai-fix-llm-driven-approach-for-automated-lint-error.md
+  - arxiv_id: 2506.03691
+    arxiv_version: v2
+    title: "LogSage: An LLM-Based Framework for CI/CD Failure Detection and Remediation with Industrial Validation"
+    authors: ["Weiyuan Xu", "Juntao Luo", "Tao Huang", "Kaixin Sui", "Jie Geng", "Qijun Ma", "Isami Akasaka", "Xiaoxue Shi", "Jing Tang", "Peng Cai"]
+    year: 2025
+    domain: 02-software-and-it-operations
+    industry: software-it
+    tags: ["production-deployment", "tool-use", "rag-agent", "evaluation", "reliability"]
+    status: candidate
+    url: https://arxiv.org/abs/2506.03691
+    file: papers/02-software-and-it-operations/2506.03691-logsage-an-llm-based-framework-for-ci-cd-failure-detection.md
+  - arxiv_id: 2608.12133
+    arxiv_version: v1
+    title: "GUIDE: Governed Unified Intelligence for Document-to-Artifact Generation in Enterprise Settings"
+    authors: ["Shivali Dalmia", "Sumukha Thoppanahalli", "Mohammadreza Sediqin", "Abhishek Mukherji"]
+    year: 2026
+    domain: 03-enterprise-knowledge-work
+    industry: enterprise-services
+    tags: ["multi-agent", "human-in-the-loop", "document-workflow", "evaluation", "reliability"]
+    status: candidate
+    url: https://arxiv.org/abs/2608.12133
+    file: papers/03-enterprise-knowledge-work/2608.12133-guide-governed-unified-intelligence-for-document-to-artifact.md
+  - arxiv_id: 2602.23481
+    arxiv_version: v2
+    title: "IDP Accelerator: Agentic Document Intelligence from Extraction to Compliance Validation"
+    authors: ["Md Mofijul Islam", "Md Sirajus Salekin", "Joe King", "Priyashree Roy", "Vamsi Thilak Gudi", "Spencer Romo", "Akhil Nooney", "David Kaleko", "Boyi Xie", "Bob Strahan", "Diego A. Socolinsky"]
+    year: 2026
+    domain: 03-enterprise-knowledge-work
+    industry: cross-industry
+    tags: ["case-study", "production-deployment", "document-workflow", "tool-use", "rag-agent", "human-in-the-loop", "evaluation", "compliance"]
+    status: candidate
+    url: https://arxiv.org/abs/2602.23481
+    file: papers/03-enterprise-knowledge-work/2602.23481-idp-accelerator-agentic-document-intelligence-from.md
+  - arxiv_id: 2607.26075
+    arxiv_version: v3
+    title: "IDP AutoOpt: Agent-Driven Optimization of Document Processing Pipeline Configurations"
+    authors: ["David Kaleko", "Sergey Ivanov", "Md Mofijul Islam"]
+    year: 2026
+    domain: 03-enterprise-knowledge-work
+    industry: cross-industry
+    tags: ["document-workflow", "tool-use", "production-deployment", "evaluation", "cost-optimization"]
+    status: candidate
+    url: https://arxiv.org/abs/2607.26075
+    file: papers/03-enterprise-knowledge-work/2607.26075-idp-autoopt-agent-driven-optimization-of-document-processing.md
+  - arxiv_id: 2605.17159
+    arxiv_version: v1
+    title: "MADP: A Multi-Agent Pipeline for Sustainable Document Processing with Human-in-the-Loop"
+    authors: ["Diego Gosmar", "Giovanni Zenezini"]
+    year: 2026
+    domain: 03-enterprise-knowledge-work
+    industry: enterprise-services
+    tags: ["multi-agent", "human-in-the-loop", "document-workflow", "production-deployment", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2605.17159
+    file: papers/03-enterprise-knowledge-work/2605.17159-madp-a-multi-agent-pipeline-for-sustainable-document.md
+  - arxiv_id: 2609.27257
+    arxiv_version: v2
+    title: "UniDataAgent: An Ontology-Grounded Agent for Enterprise Question-to-Report Automation"
+    authors: ["Yutai Duan", "Yahui Zhao", "Zhangti Li", "Yu Ma", "Zhenfeng Qi", "Shaoyang Yuan", "Jing Fan", "Jie Liu"]
+    year: 2026
+    domain: 03-enterprise-knowledge-work
+    industry: infrastructure-telecom
+    tags: ["case-study", "production-deployment", "tool-use", "evaluation", "human-in-the-loop"]
+    status: candidate
+    url: https://arxiv.org/abs/2609.27257
+    file: papers/03-enterprise-knowledge-work/2609.27257-unidataagent-an-ontology-grounded-agent-for-enterprise.md
+  - arxiv_id: 2505.20733
+    arxiv_version: v2
+    title: "E2E Process Automation Leveraging Generative AI and IDP-Based Automation Agent: A Case Study on Corporate Expense Processing"
+    authors: ["Cheonsu Jeong", "Seongmin Sim", "Hyoyoung Cho", "Sungsu Kim", "Byounggwan Shin"]
+    year: 2025
+    domain: 03-enterprise-knowledge-work
+    industry: enterprise-services
+    tags: ["case-study", "document-workflow", "human-in-the-loop", "compliance", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2505.20733
+    file: papers/03-enterprise-knowledge-work/2505.20733-e2e-process-automation-leveraging-generative-ai-and-idp.md
+  - arxiv_id: 2405.03710
+    arxiv_version: v1
+    title: "Automating the Enterprise with Foundation Models"
+    authors: ["Michael Wornow", "Avanika Narayan", "Krista Opsahl-Ong", "Quinn McIntyre", "Nigam H. Shah", "Christopher Re"]
+    year: 2024
+    domain: 03-enterprise-knowledge-work
+    industry: cross-industry
+    tags: ["case-study", "evaluation", "human-in-the-loop", "tool-use"]
+    status: candidate
+    url: https://arxiv.org/abs/2405.03710
+    file: papers/03-enterprise-knowledge-work/2405.03710-automating-the-enterprise-with-foundation-models.md
+  - arxiv_id: 2608.18543
+    arxiv_version: v1
+    title: "Bridging Search and CRM: Productionizing AI Product Research Agents for Customer Re-Engagement"
+    authors: ["Mandar Kulkarni", "Pooja A.", "Samir Shah"]
+    year: 2026
+    domain: 04-customer-and-commerce
+    industry: customer-commerce
+    tags: ["production-deployment", "multi-agent", "tool-use", "evaluation", "reliability"]
+    status: candidate
+    url: https://arxiv.org/abs/2608.18543
+    file: papers/04-customer-and-commerce/2608.18543-bridging-search-and-crm-productionizing-ai-product-research.md
+  - arxiv_id: 2606.08867
+    arxiv_version: v2
+    title: "Building Customer Support AI Agents at 100M-User Scale: An Evaluation-Driven Framework"
+    authors: ["Aman Gupta", "Kevin Rossell", "Edesio Alcobaça", "Jose Chrystian Lima Pacheco", "Carolina Baptista de Lima", "Shao Tang", "Luiz Paulo Rabachini", "Luis Moneda", "Herbert Fei", "Daniel Silva", "Rohan Ramanath"]
+    year: 2026
+    domain: 04-customer-and-commerce
+    industry: customer-commerce
+    tags: ["case-study", "production-deployment", "customer-support", "evaluation", "human-in-the-loop", "tool-use", "privacy"]
+    status: candidate
+    url: https://arxiv.org/abs/2606.08867
+    file: papers/04-customer-and-commerce/2606.08867-building-customer-support-ai-agents-at-100m-user-scale-an.md
+  - arxiv_id: 2604.23855
+    arxiv_version: v1
+    title: "Learning Selective LLM Autonomy from Copilot Feedback in Enterprise Customer Support Workflows"
+    authors: ["Nikita Borovkov", "Elisei Rykov", "Olga Tsymboi", "Sergei Filimonov", "Nikita Surnachev", "Dmitry Bitman", "Anatolii Potapov"]
+    year: 2026
+    domain: 04-customer-and-commerce
+    industry: customer-commerce
+    tags: ["case-study", "production-deployment", "customer-support", "human-in-the-loop", "tool-use", "evaluation", "reliability"]
+    status: candidate
+    url: https://arxiv.org/abs/2604.23855
+    file: papers/04-customer-and-commerce/2604.23855-learning-selective-llm-autonomy-from-copilot-feedback-in.md
+  - arxiv_id: 2611.34341
+    arxiv_version: v1
+    title: "Learning from Unreliable Operator References: Claim-Level Rewards for Customer Support Agents"
+    authors: ["Dmitrii Stoianov", "Olga Tsymboi", "Danil Taranets", "Daniil Strizhakov", "Ilya Buryak", "Almaz Dautov", "Dmitry Fatnev", "Arthur Babkin", "Aleksandr Fida", "Daniil Dryabin", "Maksim Shilenko", "Nikita Surnachev", "Anatolii Potapov"]
+    year: 2026
+    domain: 04-customer-and-commerce
+    industry: customer-commerce
+    tags: ["case-study", "production-deployment", "customer-support", "tool-use", "rag-agent", "evaluation", "reliability", "human-in-the-loop"]
+    status: candidate
+    url: https://arxiv.org/abs/2611.34341
+    file: papers/04-customer-and-commerce/2611.34341-learning-from-unreliable-operator-references-claim-level.md
+  - arxiv_id: 2609.30137
+    arxiv_version: v2
+    title: "Screen Before You Serve: Simulation for Production Customer Experience AI Agents at 140M Scale"
+    authors: ["Edesio Alcobaça", "Kevin Rossell", "Aman Gupta", "Shao Tang", "Jiwoo Hong", "Pabel Carrillo-Mendoza", "Wanderson Conceição Ferreira", "Alvaro Tedeschi", "Zayd Simjee", "Shreya Rajpal", "Bruno Finardi Hime", "Christian Sousa", "Luis Moneda", "Herbert Fei", "Daniel Silva", "Rohan Ramanath"]
+    year: 2026
+    domain: 04-customer-and-commerce
+    industry: customer-commerce
+    tags: ["case-study", "production-deployment", "customer-support", "evaluation", "tool-use", "reliability"]
+    status: candidate
+    url: https://arxiv.org/abs/2609.30137
+    file: papers/04-customer-and-commerce/2609.30137-screen-before-you-serve-simulation-for-production-customer.md
+  - arxiv_id: 2608.10224
+    arxiv_version: v1
+    title: "Self-evolving Agentic Customer Support System at LinkedIn"
+    authors: ["Chih Hui Wang", "Mengdie Tu", "Qianyun Zhang", "Wei Wu", "Lili Zhou", "Mingqi Shen", "Changshuai Wei"]
+    year: 2026
+    domain: 04-customer-and-commerce
+    industry: customer-commerce
+    tags: ["case-study", "production-deployment", "customer-support", "rag-agent", "evaluation", "human-in-the-loop", "reliability"]
+    status: candidate
+    url: https://arxiv.org/abs/2608.10224
+    file: papers/04-customer-and-commerce/2608.10224-self-evolving-agentic-customer-support-system-at-linkedin.md
+  - arxiv_id: 2507.08325
+    arxiv_version: v2
+    title: "CRMAgent: A Multi-Agent LLM System for E-Commerce CRM Message Template Generation"
+    authors: ["Yinzhu Quan", "Xinrui Li", "Ying Chen"]
+    year: 2025
+    domain: 04-customer-and-commerce
+    industry: customer-commerce
+    tags: ["multi-agent", "tool-use", "rag-agent", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2507.08325
+    file: papers/04-customer-and-commerce/2507.08325-crmagent-a-multi-agent-llm-system-for-e-commerce-crm-message.md
+  - arxiv_id: 2509.04871
+    arxiv_version: v1
+    title: "Cloning a Conversational Voice AI Agent from Call Recording Datasets for Telesales"
+    authors: ["Krittanon Kaewtawee", "Wachiravit Modecrua", "Krittin Pachtrachai", "Touchapon Kraisingkorn"]
+    year: 2025
+    domain: 04-customer-and-commerce
+    industry: customer-commerce
+    tags: ["case-study", "evaluation", "customer-support"]
+    status: candidate
+    url: https://arxiv.org/abs/2509.04871
+    file: papers/04-customer-and-commerce/2509.04871-cloning-a-conversational-voice-ai-agent-from-call-recording.md
+  - arxiv_id: 2507.05330
+    arxiv_version: v1
+    title: "MindFlow: Revolutionizing E-commerce Customer Support with Multimodal LLM Agents"
+    authors: ["Ming Gong", "Xucheng Huang", "Chenghan Yang", "Xianhan Peng", "Haoxin Wang", "Yang Liu", "Ling Jiang"]
+    year: 2025
+    domain: 04-customer-and-commerce
+    industry: customer-commerce
+    tags: ["pilot", "customer-support", "tool-use", "evaluation", "industry-collaboration"]
+    status: candidate
+    url: https://arxiv.org/abs/2507.05330
+    file: papers/04-customer-and-commerce/2507.05330-mindflow-revolutionizing-e-commerce-customer-support-with.md
+  - arxiv_id: 2512.21578
+    arxiv_version: v3
+    title: "NEMO-4-PAYPAL: Leveraging NVIDIA's Nemo Framework for empowering PayPal's Commerce Agent"
+    authors: ["Sudhanshu Garg", "Andrew Wang", "Chaitanya Kulkarni", "Ali Sahami", "Farhad Farahani", "Sean Yun-Shiuan Chuang", "Jian Wan", "Srinivasan Manoharan", "Uma Kona", "Nitin Sharma", "Linsey Pang", "Prakhar Mehrotra", "Jessica Clark", "Mark Moyou"]
+    year: 2025
+    domain: 04-customer-and-commerce
+    industry: finance
+    tags: ["case-study", "industry-collaboration", "multi-agent", "tool-use", "cost-optimization", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2512.21578
+    file: papers/04-customer-and-commerce/2512.21578-nemo-4-paypal-leveraging-nvidia-s-nemo-framework-for.md
+  - arxiv_id: 2608.25928
+    arxiv_version: v1
+    title: "AI Agentic Selective Laser Sintering Process Optimization"
+    authors: ["Peter Pak", "Victor Alvarado", "Amir Barati Farimani"]
+    year: 2026
+    domain: 05-manufacturing-supply-chain-logistics
+    industry: manufacturing
+    tags: ["tool-use", "human-in-the-loop", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2608.25928
+    file: papers/05-manufacturing-supply-chain-logistics/2608.25928-ai-agentic-selective-laser-sintering-process-optimization.md
+  - arxiv_id: 2610.34569
+    arxiv_version: v1
+    title: "Agentic AI Orchestration Framework for Spatial Intelligence: Supply Chain Deployment"
+    authors: ["Constantinos Papantoniou", "Brian Hilton"]
+    year: 2026
+    domain: 05-manufacturing-supply-chain-logistics
+    industry: supply-chain-logistics
+    tags: ["pilot", "case-study", "multi-agent", "human-in-the-loop", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2610.34569
+    file: papers/05-manufacturing-supply-chain-logistics/2610.34569-agentic-ai-orchestration-framework-for-spatial-intelligence.md
+  - arxiv_id: 2609.09503
+    arxiv_version: v1
+    title: "Agentic AI-enabled Semantic Commissioning of a Cognitive Digital Twin for Reconfigurable Manufacturing"
+    authors: ["Yangyang Liu", "Xun Xu", "Jan Polzer"]
+    year: 2026
+    domain: 05-manufacturing-supply-chain-logistics
+    industry: manufacturing
+    tags: ["multi-agent", "rag-agent", "tool-use", "digital-twin", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2609.09503
+    file: papers/05-manufacturing-supply-chain-logistics/2609.09503-agentic-ai-enabled-semantic-commissioning-of-a-cognitive.md
+  - arxiv_id: 2603.29755
+    arxiv_version: v1
+    title: "CausalPulse: An Industrial-Grade Neurosymbolic Multi-Agent Copilot for Causal Diagnostics in Smart Manufacturing"
+    authors: ["Chathurangi Shyalika", "Utkarshani Jaimini", "Cory Henson", "Amit Sheth"]
+    year: 2026
+    domain: 05-manufacturing-supply-chain-logistics
+    industry: manufacturing
+    tags: ["multi-agent", "tool-use", "human-in-the-loop", "industry-collaboration", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2603.29755
+    file: papers/05-manufacturing-supply-chain-logistics/2603.29755-causalpulse-an-industrial-grade-neurosymbolic-multi-agent.md
+  - arxiv_id: 2604.05987
+    arxiv_version: v1
+    title: "Flowr -- Scaling Up Retail Supply Chain Operations Through Agentic AI in Large Scale Supermarket Chains"
+    authors: ["Eranga Bandara", "Ross Gore", "Sachin Shetty", "Piumi Siyambalapitiya", "Sachini Rajapakse", "Isurunima Kularathna", "Pramoda Karunarathna", "Ravi Mukkamala", "Peter Foytik", "Safdar H. Bouk", "Abdul Rahman", "Xueping Liang", "Amin Hass", "Tharaka Hewa", "Ng Wee Keong", "Kasun De Zoysa", "Aruna Withanage", "Nilaan Loganathan"]
+    year: 2026
+    domain: 05-manufacturing-supply-chain-logistics
+    industry: supply-chain-logistics
+    tags: ["multi-agent", "human-in-the-loop", "tool-use", "industry-collaboration", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2604.05987
+    file: papers/05-manufacturing-supply-chain-logistics/2604.05987-flowr-scaling-up-retail-supply-chain-operations-through.md
+  - arxiv_id: 2511.02071
+    arxiv_version: v2
+    title: "Human-AI Co-Embodied Intelligence for Scientific Experimentation and Manufacturing"
+    authors: ["Xinyi Lin", "Yuyang Zhang", "Yuanhang Gan", "Juntao Chen", "Hao Shen", "Yichun He", "Lijun Li", "Ze Yuan", "Shuang Wang", "Chaohao Wang", "Rui Zhang", "Na Li", "Jia Liu"]
+    year: 2025
+    domain: 05-manufacturing-supply-chain-logistics
+    industry: manufacturing
+    tags: ["human-in-the-loop", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2511.02071
+    file: papers/05-manufacturing-supply-chain-logistics/2511.02071-human-ai-co-embodied-intelligence-for-scientific.md
+  - arxiv_id: 2511.18258
+    arxiv_version: v1
+    title: "Hybrid Agentic AI and Multi-Agent Systems in Smart Manufacturing"
+    authors: ["Mojtaba A. Farahani", "Md Irfan Khan", "Thorsten Wuest"]
+    year: 2025
+    domain: 05-manufacturing-supply-chain-logistics
+    industry: manufacturing
+    tags: ["multi-agent", "tool-use", "human-in-the-loop", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2511.18258
+    file: papers/05-manufacturing-supply-chain-logistics/2511.18258-hybrid-agentic-ai-and-multi-agent-systems-in-smart.md
+  - arxiv_id: 2507.15268
+    arxiv_version: v2
+    title: "IM-Chat: A Multi-agent LLM Framework Integrating Tool-Calling and Diffusion Modeling for Knowledge Transfer in Injection Molding Industry"
+    authors: ["Junhyeong Lee", "Joon-Young Kim", "Heekyu Kim", "Inhyo Lee", "Seunghwa Ryu"]
+    year: 2025
+    domain: 05-manufacturing-supply-chain-logistics
+    industry: manufacturing
+    tags: ["multi-agent", "tool-use", "rag-agent"]
+    status: candidate
+    url: https://arxiv.org/abs/2507.15268
+    file: papers/05-manufacturing-supply-chain-logistics/2507.15268-im-chat-a-multi-agent-llm-framework-integrating-tool-calling.md
+  - arxiv_id: 2405.16887
+    arxiv_version: v2
+    title: "A Large Language Model-based multi-agent manufacturing system for intelligent shopfloor"
+    authors: ["Zhen Zhao", "Dunbing Tang", "Changchun Liu", "Liping Wang", "Zequn Zhang", "Haihua Zhu", "Kai Chen", "Qingwei Nie", "Yuchen Ji"]
+    year: 2024
+    domain: 05-manufacturing-supply-chain-logistics
+    industry: manufacturing
+    tags: ["multi-agent"]
+    status: candidate
+    url: https://arxiv.org/abs/2405.16887
+    file: papers/05-manufacturing-supply-chain-logistics/2405.16887-a-large-language-model-based-multi-agent-manufacturing.md
+  - arxiv_id: 2604.18233
+    arxiv_version: v1
+    title: "Aether: Network Validation Using Agentic AI and Digital Twin"
+    authors: ["Jordan Auge", "Sam Betts", "Giovanna Carofiglio", "Giulio Grassi", "Martin Gysi", "John Kenneth d'Souza"]
+    year: 2026
+    domain: 06-energy-infrastructure-mobility
+    industry: infrastructure-telecom
+    tags: ["case-study", "multi-agent", "digital-twin", "human-in-the-loop", "tool-use", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2604.18233
+    file: papers/06-energy-infrastructure-mobility/2604.18233-aether-network-validation-using-agentic-ai-and-digital-twin.md
+  - arxiv_id: 2606.09122
+    arxiv_version: v1
+    title: "Autonomous Incident Resolution at Hyperscale: An Agentic AI Architecture for Network Operations"
+    authors: ["Arun Malik"]
+    year: 2026
+    domain: 06-energy-infrastructure-mobility
+    industry: infrastructure-telecom
+    tags: ["production-deployment", "multi-agent", "tool-use", "reliability", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2606.09122
+    file: papers/06-energy-infrastructure-mobility/2606.09122-autonomous-incident-resolution-at-hyperscale-an-agentic-ai.md
+  - arxiv_id: 2607.22948
+    arxiv_version: v1
+    title: "Building AI That Works: ESnet's Pragmatic Approach to AI-Driven Operational Excellence"
+    authors: ["Bin Dong", "Sukhada Gholba", "Brooklin Gore", "Shawn Kwang", "David Mitchell", "Samuel Oehlert", "Garrett Stewart", "Brendan White", "Luke Baker", "Ed Balas", "Britt Gathright", "Chin Guok", "Jon-Paul Heron", "John MacAuley", "Scott Richmond", "Chris Robb", "Chris Tracy", "Kesheng Wu"]
+    year: 2026
+    domain: 06-energy-infrastructure-mobility
+    industry: infrastructure-telecom
+    tags: ["case-study", "pilot", "tool-use", "human-in-the-loop", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2607.22948
+    file: papers/06-energy-infrastructure-mobility/2607.22948-building-ai-that-works-esnet-s-pragmatic-approach-to-ai.md
+  - arxiv_id: 2608.09949
+    arxiv_version: v1
+    title: "Closed-Loop LLM Co-Pilots for Digital Agriculture"
+    authors: ["Serge Kernbach"]
+    year: 2026
+    domain: 06-energy-infrastructure-mobility
+    industry: agriculture
+    tags: ["multi-agent", "human-in-the-loop", "case-study", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2608.09949
+    file: papers/06-energy-infrastructure-mobility/2608.09949-closed-loop-llm-co-pilots-for-digital-agriculture.md
+  - arxiv_id: 2602.01041
+    arxiv_version: v2
+    title: "Coordinated Control of Multiple Construction Machines Using LLM-Generated Behavior Trees with Flag-Based Synchronization"
+    authors: ["Akinosuke Tsutsumi", "Tomoya Itsuka", "Yuichiro Kasahara", "Tomoya Kouno", "Kota Akinari", "Genki Yamauchi", "Daisuke Endo", "Taro Abe", "Takeshi Hashimoto", "Keiji Nagatani", "Ryo Kurazume"]
+    year: 2026
+    domain: 06-energy-infrastructure-mobility
+    industry: construction
+    tags: ["robotics", "human-in-the-loop", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2602.01041
+    file: papers/06-energy-infrastructure-mobility/2602.01041-coordinated-control-of-multiple-construction-machines-using.md
+  - arxiv_id: 2609.00106
+    arxiv_version: v1
+    title: "Deploying and Evaluating a Smart-Agriculture Agentic Engine for Full-Season Soybean Farm Operations"
+    authors: ["Ao Qu", "Panagiotis Michelakis", "Linyuan Han", "Yiannis Hadjiyianni", "Kun Ouyang", "Konstantinos Siskos", "Feng Li", "Ran Meng", "Jingchi Jiang", "Dimitrios Stamoulis", "Jie Liu"]
+    year: 2026
+    domain: 06-energy-infrastructure-mobility
+    industry: agriculture
+    tags: ["multi-agent", "digital-twin", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2609.00106
+    file: papers/06-energy-infrastructure-mobility/2609.00106-deploying-and-evaluating-a-smart-agriculture-agentic-engine.md
+  - arxiv_id: 2610.11768
+    arxiv_version: v1
+    title: "Narrow and Deep: An Ontology Tower as the Knowledge of an LLM Agent for an Industrial Equipment System"
+    authors: ["Younghwan Joo", "Sung-il Kim"]
+    year: 2026
+    domain: 06-energy-infrastructure-mobility
+    industry: energy
+    tags: ["evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2610.11768
+    file: papers/06-energy-infrastructure-mobility/2610.11768-narrow-and-deep-an-ontology-tower-as-the-knowledge-of-an-llm.md
+  - arxiv_id: 2508.17094
+    arxiv_version: v3
+    title: "PowerChain: A Verifiable Agentic AI System for Automating Distribution Grid Analyses"
+    authors: ["Emmanuel O. Badmus", "Peng Sang", "Dimitrios Stamoulis", "Amritanshu Pandey"]
+    year: 2025
+    domain: 06-energy-infrastructure-mobility
+    industry: energy
+    tags: ["tool-use", "evaluation", "reliability"]
+    status: candidate
+    url: https://arxiv.org/abs/2508.17094
+    file: papers/06-energy-infrastructure-mobility/2508.17094-powerchain-a-verifiable-agentic-ai-system-for-automating.md
+  - arxiv_id: 2508.02344
+    arxiv_version: v2
+    title: "Traffic-R1: Reinforced LLMs Bring Human-Like Reasoning to Traffic Signal Control Systems"
+    authors: ["Xingchen Zou", "Yuhao Yang", "Zheng Chen", "Xixuan Hao", "Yiqi Chen", "Chao Huang", "Yuxuan Liang"]
+    year: 2025
+    domain: 06-energy-infrastructure-mobility
+    industry: transport-mobility
+    tags: ["multi-agent", "evaluation", "production-deployment"]
+    status: candidate
+    url: https://arxiv.org/abs/2508.02344
+    file: papers/06-energy-infrastructure-mobility/2508.02344-traffic-r1-reinforced-llms-bring-human-like-reasoning-to.md
+  - arxiv_id: 2606.19602
+    arxiv_version: v1
+    title: "Configurable Clinical Information Extraction with Agentic RAG: What Works, What Breaks, and Why"
+    authors: ["Osman Alperen Çinar-Koraş", "Marie Bauer", "Sameh Khattab", "Merlin Engelke", "Moon Kim", "Stephan Settelmeier", "Shigeyasu Sugawara", "Fabian Freisleben", "Felix Nensa", "Jens Kleesiek"]
+    year: 2026
+    domain: 07-healthcare-and-life-sciences
+    industry: healthcare
+    tags: ["rag-agent", "tool-use", "human-in-the-loop", "evaluation", "case-study"]
+    status: candidate
+    url: https://arxiv.org/abs/2606.19602
+    file: papers/07-healthcare-and-life-sciences/2606.19602-configurable-clinical-information-extraction-with-agentic.md
+  - arxiv_id: 2604.16346
+    arxiv_version: v2
+    title: "DR. INFO at the Point of Care: A Prospective Pilot Study of Physician-Perceived Value of an Agentic AI Clinical Assistant"
+    authors: ["Rogerio Corga Da Silva", "Miguel Romano", "Tiago Mendes", "Marta Isidoro", "Sandhanakrishnan Ravichandran", "Shivesh Kumar", "Michiel van der Heijden", "Olivier Fail", "Valentine Emmanuel Gnanapragasam"]
+    year: 2026
+    domain: 07-healthcare-and-life-sciences
+    industry: healthcare
+    tags: ["pilot", "field-study", "rag-agent", "evaluation", "human-in-the-loop"]
+    status: candidate
+    url: https://arxiv.org/abs/2604.16346
+    file: papers/07-healthcare-and-life-sciences/2604.16346-dr-info-at-the-point-of-care-a-prospective-pilot-study-of.md
+  - arxiv_id: 2608.21057
+    arxiv_version: v2
+    title: "Designing a Robust LLM-Based Evaluation System for Agentic AI in Drug Discovery Through Human Alignment"
+    authors: ["Emma Granqvist", "Rocío Mercado", "Samuel Genheden"]
+    year: 2026
+    domain: 07-healthcare-and-life-sciences
+    industry: life-sciences
+    tags: ["evaluation", "human-in-the-loop", "tool-use"]
+    status: candidate
+    url: https://arxiv.org/abs/2608.21057
+    file: papers/07-healthcare-and-life-sciences/2608.21057-designing-a-robust-llm-based-evaluation-system-for-agentic.md
+  - arxiv_id: 2610.06411
+    arxiv_version: v2
+    title: "From Benchmark to Bench: Can Agents Survive Real-World Drug Discovery?"
+    authors: ["Pierre Llompart", "Levent Guner", "Helen Lai", "Alessandro Tibo", "Yijie Xu"]
+    year: 2026
+    domain: 07-healthcare-and-life-sciences
+    industry: life-sciences
+    tags: ["tool-use", "evaluation", "case-study", "industry-collaboration"]
+    status: candidate
+    url: https://arxiv.org/abs/2610.06411
+    file: papers/07-healthcare-and-life-sciences/2610.06411-from-benchmark-to-bench-can-agents-survive-real-world-drug.md
+  - arxiv_id: 2611.05551
+    arxiv_version: v1
+    title: "VirtualTrialHarness: Coordinating Agentic Operationalization of Virtual Trial Protocols Across Complex Clinical Schemas"
+    authors: ["Pengze Li", "Jingna Feng", "Yue Yu", "Yining Wu", "Xinyue Hu", "Jie Lin", "Avanti Bhandarkar", "Cui Tao"]
+    year: 2026
+    domain: 07-healthcare-and-life-sciences
+    industry: healthcare
+    tags: ["evaluation", "case-study", "tool-use"]
+    status: candidate
+    url: https://arxiv.org/abs/2611.05551
+    file: papers/07-healthcare-and-life-sciences/2611.05551-virtualtrialharness-coordinating-agentic-operationalization.md
+  - arxiv_id: 2509.26153
+    arxiv_version: v3
+    title: "A Field Guide to Deploying AI Agents in Clinical Practice"
+    authors: ["Jack Gallifant", "Katherine C. Kellogg", "Matt Butler", "Amanda Centi", "Shan Chen", "Patrick F. Doyle", "Sayon Dutta", "Joyce Guo", "Matthew J. Hadfield", "Esther H. Kim", "David E. Kozono", "Hugo JWL Aerts", "Adam B. Landman", "Raymond H. Mak", "Rebecca G. Mishuris", "Tanna L. Nelson", "Guergana K. Savova", "Elad Sharon", "Benjamin C. Silverman", "Umit Topaloglu", "Jeremy L. Warner", "Danielle S. Bitterman"]
+    year: 2025
+    domain: 07-healthcare-and-life-sciences
+    industry: healthcare
+    tags: ["case-study", "field-study"]
+    status: candidate
+    url: https://arxiv.org/abs/2509.26153
+    file: papers/07-healthcare-and-life-sciences/2509.26153-a-field-guide-to-deploying-ai-agents-in-clinical-practice.md
+  - arxiv_id: 2510.02463
+    arxiv_version: v2
+    title: "CLARITY: Clinical Assistant for Routing, Inference, and Triage"
+    authors: ["Vladimir Shaposhnikov", "Aleksandr Nesterov", "Ilia Kopanichuk", "Ivan Bakulin", "Egor Zhelvakov", "Ruslan Abramov", "Ekaterina Tsapieva", "Iaroslav Bespalov", "Dmitry V. Dylov", "Ivan Oseledets"]
+    year: 2025
+    domain: 07-healthcare-and-life-sciences
+    industry: healthcare
+    tags: ["pilot", "evaluation", "multi-agent", "human-in-the-loop", "reliability"]
+    status: candidate
+    url: https://arxiv.org/abs/2510.02463
+    file: papers/07-healthcare-and-life-sciences/2510.02463-clarity-clinical-assistant-for-routing-inference-and-triage.md
+  - arxiv_id: 2511.18259
+    arxiv_version: v2
+    title: "DiscoVerse: Multi-Agent Pharmaceutical Co-Scientist for Traceable Drug Discovery and Reverse Translation"
+    authors: ["Xiaochen Zheng", "Alvaro Serra", "Ilya Schneider Chernov", "Maddalena Marchesi", "Eunice Musvasva", "Tatyana Y. Doktorova"]
+    year: 2025
+    domain: 07-healthcare-and-life-sciences
+    industry: life-sciences
+    tags: ["multi-agent", "human-in-the-loop", "evaluation", "case-study"]
+    status: candidate
+    url: https://arxiv.org/abs/2511.18259
+    file: papers/07-healthcare-and-life-sciences/2511.18259-discoverse-multi-agent-pharmaceutical-co-scientist-for.md
+  - arxiv_id: 2509.15957
+    arxiv_version: v1
+    title: "EHR-MCP: Real-world Evaluation of Clinical Information Retrieval by Large Language Models via Model Context Protocol"
+    authors: ["Kanato Masayoshi", "Masahiro Hashimoto", "Ryoichi Yokoyama", "Naoki Toda", "Yoshifumi Uwamino", "Shogo Fukuda", "Ho Namkoong", "Masahiro Jinzaki"]
+    year: 2025
+    domain: 07-healthcare-and-life-sciences
+    industry: healthcare
+    tags: ["tool-use", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2509.15957
+    file: papers/07-healthcare-and-life-sciences/2509.15957-ehr-mcp-real-world-evaluation-of-clinical-information.md
+  - arxiv_id: 2606.29142
+    arxiv_version: v2
+    title: "Agent Security Meets Regulatory Reality -- A Practitioner Systematization of Autonomous-Agent Threats and Controls in Regulated Financial Systems"
+    authors: ["Krishna Mohan Guda Nagavenkata Srinivasa", "Satya Phanindra Kalaga", "Karthik Guda Vishnu"]
+    year: 2026
+    domain: 08-finance-insurance-legal-public
+    industry: finance
+    tags: ["production-deployment", "security", "compliance", "multi-agent", "tool-use"]
+    status: candidate
+    url: https://arxiv.org/abs/2606.29142
+    file: papers/08-finance-insurance-legal-public/2606.29142-agent-security-meets-regulatory-reality-a-practitioner.md
+  - arxiv_id: 2602.13213
+    arxiv_version: v2
+    title: "Agentic AI for Commercial Insurance Underwriting with Adversarial Self-Critique"
+    authors: ["Joyjit Roy", "Samaresh Kumar Singh"]
+    year: 2026
+    domain: 08-finance-insurance-legal-public
+    industry: insurance
+    tags: ["multi-agent", "human-in-the-loop", "rag-agent", "evaluation", "reliability", "compliance"]
+    status: candidate
+    url: https://arxiv.org/abs/2602.13213
+    file: papers/08-finance-insurance-legal-public/2602.13213-agentic-ai-for-commercial-insurance-underwriting-with.md
+  - arxiv_id: 2509.13137
+    arxiv_version: v1
+    title: "Agentic AI for Financial Crime Compliance"
+    authors: ["Henrik Axelsen", "Valdemar Licht", "Jan Damsgaard"]
+    year: 2025
+    domain: 08-finance-insurance-legal-public
+    industry: finance
+    tags: ["compliance", "industry-collaboration", "multi-agent", "case-study"]
+    status: candidate
+    url: https://arxiv.org/abs/2509.13137
+    file: papers/08-finance-insurance-legal-public/2509.13137-agentic-ai-for-financial-crime-compliance.md
+  - arxiv_id: 2510.00156
+    arxiv_version: v1
+    title: "AuditAgent: Expert-Guided Multi-Agent Reasoning for Cross-Document Fraudulent Evidence Discovery"
+    authors: ["Songran Bai", "Bingzhe Wu", "Yiwei Zhang", "Chengke Wu", "Xiaolong Zheng", "Yaze Yuan", "Ke Wu", "Jianqiang Li"]
+    year: 2025
+    domain: 08-finance-insurance-legal-public
+    industry: finance
+    tags: ["multi-agent", "rag-agent", "document-workflow", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2510.00156
+    file: papers/08-finance-insurance-legal-public/2510.00156-auditagent-expert-guided-multi-agent-reasoning-for-cross.md
+  - arxiv_id: 2510.07645
+    arxiv_version: v1
+    title: "Banking Done Right: Redefining Retail Banking with Language-Centric AI"
+    authors: ["Xin Jie Chua", "Jeraelyn Ming Li Tan", "Jia Xuan Tan", "Soon Chang Poh", "Yi Xian Goh", "Debbie Hui Tian Choong", "Chee Mun Foong", "Sze Jue Yang", "Chee Seng Chan"]
+    year: 2025
+    domain: 08-finance-insurance-legal-public
+    industry: finance
+    tags: ["production-deployment", "multi-agent", "human-in-the-loop", "compliance", "rag-agent", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2510.07645
+    file: papers/08-finance-insurance-legal-public/2510.07645-banking-done-right-redefining-retail-banking-with-language.md
+  - arxiv_id: 2507.17289
+    arxiv_version: v3
+    title: "Compliance Brain Assistant: Conversational Agentic AI for Assisting Compliance Tasks in Enterprise Environments"
+    authors: ["Shitong Zhu", "Chenhao Fang", "Derek Larson", "Neel Reddy Pochareddy", "Rajeev Rao", "Sophie Zeng", "Yanqing Peng", "Wendy Summer", "Alex Goncalves", "Arya Pudota", "Hervé Robert"]
+    year: 2025
+    domain: 08-finance-insurance-legal-public
+    industry: legal
+    tags: ["rag-agent", "tool-use", "compliance", "privacy", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2507.17289
+    file: papers/08-finance-insurance-legal-public/2507.17289-compliance-brain-assistant-conversational-agentic-ai-for.md
+  - arxiv_id: 2506.01423
+    arxiv_version: v1
+    title: "FinRobot: Generative Business Process AI Agents for Enterprise Resource Planning in Finance"
+    authors: ["Hongyang Yang", "Likun Lin", "Yang She", "Xinyu Liao", "Jiaoyang Wang", "Runjia Zhang", "Yuquan Mo", "Christina Dan Wang"]
+    year: 2025
+    domain: 08-finance-insurance-legal-public
+    industry: finance
+    tags: ["case-study", "multi-agent", "tool-use", "compliance", "human-in-the-loop", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2506.01423
+    file: papers/08-finance-insurance-legal-public/2506.01423-finrobot-generative-business-process-ai-agents-for.md
+  - arxiv_id: 2505.19197
+    arxiv_version: v3
+    title: "Structuring the Unstructured: A Multi-Agent System for Extracting and Querying Financial KPIs and Guidance"
+    authors: ["Chanyeol Choi", "Alejandro Lopez-Lira", "Yongjae Lee", "Jihoon Kwon", "Minjae Kim", "Juneha Hwang", "Minsoo Ha", "Chaewoon Kim", "Jaeseon Ha", "Suyeol Yun", "Jin Kim"]
+    year: 2025
+    domain: 08-finance-insurance-legal-public
+    industry: finance
+    tags: ["multi-agent", "tool-use", "evaluation", "document-workflow", "industry-collaboration"]
+    status: candidate
+    url: https://arxiv.org/abs/2505.19197
+    file: papers/08-finance-insurance-legal-public/2505.19197-structuring-the-unstructured-a-multi-agent-system-for.md
+  - arxiv_id: 2412.11063
+    arxiv_version: v1
+    title: "LAW: Legal Agentic Workflows for Custody and Fund Services Contracts"
+    authors: ["William Watson", "Nicole Cho", "Nishan Srishankar", "Zhen Zeng", "Lucas Cecchi", "Daniel Scott", "Suchetha Siddagangappa", "Rachneet Kaur", "Tucker Balch", "Manuela Veloso"]
+    year: 2024
+    domain: 08-finance-insurance-legal-public
+    industry: legal
+    tags: ["multi-agent", "tool-use", "evaluation", "document-workflow", "industry-collaboration"]
+    status: candidate
+    url: https://arxiv.org/abs/2412.11063
+    file: papers/08-finance-insurance-legal-public/2412.11063-law-legal-agentic-workflows-for-custody-and-fund-services.md
+  - arxiv_id: 2609.21267
+    arxiv_version: v1
+    title: "Efficient Benchmarking in Production: A Study of an Evolving LLM Agent"
+    authors: ["Yining She", "Lei Lin"]
+    year: 2026
+    domain: 09-deployment-evaluation-governance
+    industry: cross-industry
+    tags: ["production-deployment", "evaluation", "case-study", "cost-optimization", "reliability"]
+    status: candidate
+    url: https://arxiv.org/abs/2609.21267
+    file: papers/09-deployment-evaluation-governance/2609.21267-efficient-benchmarking-in-production-a-study-of-an-evolving.md
+  - arxiv_id: 2605.20210
+    arxiv_version: v1
+    title: "Governance by Design: Architecting Agentic AI for Organizational Learning and Scalable Autonomy"
+    authors: ["Nelly Dux", "Cristina Alaimo", "Philippe Roussiere", "Abhishek Kumar Mishra"]
+    year: 2026
+    domain: 09-deployment-evaluation-governance
+    industry: enterprise-services
+    tags: ["case-study", "pilot", "multi-agent", "tool-use", "human-in-the-loop", "cost-optimization", "roi"]
+    status: candidate
+    url: https://arxiv.org/abs/2605.20210
+    file: papers/09-deployment-evaluation-governance/2605.20210-governance-by-design-architecting-agentic-ai-for.md
+  - arxiv_id: 2606.17519
+    arxiv_version: v1
+    title: "Scaling Enterprise Agent Routing: Degradation, Diagnosis, and Recovery"
+    authors: ["Kellen Gillespie", "Robyn Perry"]
+    year: 2026
+    domain: 09-deployment-evaluation-governance
+    industry: enterprise-services
+    tags: ["evaluation", "reliability", "tool-use", "production-deployment"]
+    status: candidate
+    url: https://arxiv.org/abs/2606.17519
+    file: papers/09-deployment-evaluation-governance/2606.17519-scaling-enterprise-agent-routing-degradation-cardiagnosis.md
+  - arxiv_id: 2511.10049
+    arxiv_version: v1
+    title: "Continuous Benchmark Generation for Evaluating Enterprise-scale LLM Agents"
+    authors: ["Divyanshu Saxena", "Rishikesh Maurya", "Xiaoxuan Ou", "Gagan Somashekar", "Shachee Mishra Gupta", "Arun Iyer", "Yu Kang", "Chetan Bansal", "Aditya Akella", "Saravan Rajmohan"]
+    year: 2025
+    domain: 09-deployment-evaluation-governance
+    industry: cross-industry
+    tags: ["case-study", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2511.10049
+    file: papers/09-deployment-evaluation-governance/2511.10049-continuous-benchmark-generation-for-evaluating-enterprise.md
+  - arxiv_id: 2510.23856
+    arxiv_version: v2
+    title: "From Benchmarks to Business Impact: Deploying IBM Generalist Agent in Enterprise Production"
+    authors: ["Segev Shlomov", "Alon Oved", "Sami Marreed", "Ido Levy", "Offer Akrabi", "Avi Yaeli", "Łukasz Strąk", "Elizabeth Koumpan", "Yinon Goldshtein", "Eilam Shapira", "Nir Mashkif", "Asaf Adi"]
+    year: 2025
+    domain: 09-deployment-evaluation-governance
+    industry: cross-industry
+    tags: ["pilot", "evaluation", "human-in-the-loop", "reliability", "compliance", "security", "cost-optimization"]
+    status: candidate
+    url: https://arxiv.org/abs/2510.23856
+    file: papers/09-deployment-evaluation-governance/2510.23856-from-benchmarks-to-business-impact-deploying-ibm-generalist.md
+  - arxiv_id: 2512.04123
+    arxiv_version: v4
+    title: "Measuring Agents in Production"
+    authors: ["Melissa Z. Pan", "Negar Arabzadeh", "Riccardo Cogo", "Yuxuan Zhu", "Alexander Xiong", "Lakshya A Agrawal", "Huanzhi Mao", "Emma Shen", "Sid Pallerla", "Liana Patel", "Shu Liu", "Tianneng Shi", "Xiaoyuan Liu", "Jared Quincy Davis", "Emmanuele Lacavalla", "Alessandro Basile", "Shuyi Yang", "Paul Castro", "Daniel Kang", "Koushik Sen", "Dawn Song", "Joseph E. Gonzalez", "Ion Stoica", "Matei Zaharia", "Marquita Ellis"]
+    year: 2025
+    domain: 09-deployment-evaluation-governance
+    industry: cross-industry
+    tags: ["field-study", "case-study", "survey", "production-deployment", "evaluation", "reliability", "human-in-the-loop"]
+    status: candidate
+    url: https://arxiv.org/abs/2512.04123
+    file: papers/09-deployment-evaluation-governance/2512.04123-measuring-agents-in-production.md
+  - arxiv_id: 2608.12674
+    arxiv_version: v1
+    title: "Lines and Ladders: A Context-Aware Multi-Agent Framework for Large-Scale Retail Price Taxonomy"
+    authors: ["Ravi Teja Chunduri", "Srikaran Reddy Boya", "Deep Narayan Mishra", "Ajay Kumar B", "Karthik Kumaran", "Pranay Kona"]
+    year: 2026
+    domain: 10-retail
+    industry: retail
+    tags: ["multi-agent", "production-deployment", "human-in-the-loop", "evaluation"]
+    status: candidate
+    url: https://arxiv.org/abs/2608.12674
+    file: papers/10-retail/2608.12674-lines-and-ladders-a-context-aware-multi-agent-framework-for.md
